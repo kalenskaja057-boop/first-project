@@ -1,0 +1,82 @@
+body {
+    background-color: rgb(52, 105, 219);
+}
+
+h1{
+    background-color: rgb(85, 236, 186);
+    text-align: center;
+    color:darkslategray;
+}
+
+img{
+   width: 800px; 
+    margin: 50px;
+    border: 10px double blueviolet
+}
+.imejes5{
+  border-bottom:10px dashed magenta;  
+}
+
+
+.imejes2 {
+    border-radius: 100px;
+}
+
+
+
+.imejes1{
+    border-top-right-radius:300px;
+}
+
+a{
+    color: brown;
+    text-decoration: none;
+}
+
+ul{
+    color: mediumaquamarine;
+    list-style: "🌗";
+}
+
+.t1{
+    color: greenyellow;
+    background-color: dodgerblue;
+    padding: 30px;
+    margin: 150px;
+    border-radius: 50%;
+    display: inline-block;
+    transition: all 1s;
+}
+
+.t1:hover{
+    background-color: navy;
+    color: midnightblue;
+    transform:scale(2) ;
+    transform: scale(1.5);
+}
+.t2 {
+    background: linear-gradient(to right, rgb(0, 72, 228),rgba(76, 0, 255, 0.384));
+    color: rgb(0, 255, 170);
+        padding: 10px 40px;
+        border-radius: 10px; 
+        display: inline-block;
+        transition: all 3s;
+}
+.t2:hover {
+color: bisque;
+background: linear-gradient(to right, rgb(68, 1, 255),rgb(255, 145, 0));
+transform: rotate(1111111111123456789009876543212345678778787877878120983102938102938deg);
+}
+
+.t3 {
+  color: greenyellow; 
+  display: inline-block;
+  margin: 150px;
+  border:2px solid rgb(94, 255, 0); 
+  padding: 10px 30px;
+  transition: all 3s;
+}
+.t3:hover {
+box-shadow: -10px -10px 30px red;
+transform:translateY(-100px)
+}
